@@ -2,7 +2,7 @@
 Contributors: bplugins, abuhayat, freemius, prosanta10
 Tags: block, timeline, vertical timeline, horizontal timeline, timeline builder
 Tested up to: 7.1
-Stable tag: 1.5.8
+Stable tag: 1.5.9
 Requires PHP: 7.4
 Requires at least: 6.5
 Donate link: https://www.buymeacoffee.com/abuhayat
@@ -88,6 +88,8 @@ Create vertical timelines for:
 
 ### Interactive Story Timeline (Pro)
 
+https://youtu.be/gSVHGtsRmVM?si=lOfVrsUFu6ldvWVd
+
 Create interactive, media-rich stories using a zoomable timeline with groups and eras. 
 
  - Pro features include:
@@ -116,6 +118,8 @@ Create collapsible timeline groups with:
 ### Timeline Analytics
 
 Understand how visitors interact with your timelines.
+
+https://youtu.be/PkGT-hCp2hM?si=NoFReN0TWo7brKpq
 
 Track supported metrics such as:
 
@@ -222,7 +226,7 @@ The plugin is useful for many types of WordPress websites:
 - Learn from our tutorials on [YouTube Channel](https://www.youtube.com/@bplugins)
 - Or rate [Timeline Block](https://wordpress.org/support/plugin/timeline-block-block/reviews/#new-post) on WordPress
 
-
+https://www.youtube.com/watch?v=SlZzG_Ti1Ic
 
 = How to use =
 - First, install the *Timeline Block* plugin
@@ -235,7 +239,6 @@ The plugin is useful for many types of WordPress websites:
 
 = Feedback =
 - Did you like this plugin? Dislike it? Do you have a feature request? [Please share your feedback with us](mailto:support@bplugins.com 'Send feedback')
-
 
 ### ⭐ Check out the Parent Plugin of this plugin-
 
@@ -319,6 +322,9 @@ Please report security bugs found in the source code of the Timeline Block plugi
 
 
 == Changelog ==
+
+= 1.5.9 - 2 December 2026 =
+* Updated: Black Friday sale extended to 7 December 2026.
 
 = 1.5.8 - 17 November 2026 =
 * Added Discount Promo Banner.

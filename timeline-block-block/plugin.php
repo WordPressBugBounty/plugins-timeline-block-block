@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Timeline Block - Beautiful Timeline Builder
  * Description: Display timeline content on your site.
- * Version: 1.5.8
+ * Version: 1.5.9
  * Requires at least: 6.5
  * Author: bPlugins
  * Author URI: https://bplugins.com
@@ -23,7 +23,7 @@ if (function_exists('tlgb_fs')) {
 } else {
   // Constant 
   $tlgb_http_host = isset( $_SERVER['HTTP_HOST'] ) ? sanitize_text_field( wp_unslash( $_SERVER['HTTP_HOST'] ) ) : '';
-  define( 'TLGB_VERSION', 'localhost' === $tlgb_http_host ? time() : '1.5.8' );
+  define( 'TLGB_VERSION', 'localhost' === $tlgb_http_host ? time() : '1.5.9' );
   define('TLGB_DIR_URL', plugin_dir_url(__FILE__));
   define('TLGB_DIR_PATH', plugin_dir_path(__FILE__));
   define('TLGB_PLUGIN_BASENAME', plugin_basename(__FILE__));
@@ -62,6 +62,7 @@ if (function_exists('tlgb_fs')) {
         do_action('tlgb_fs_loaded');
     }
   }
+  require_once TLGB_DIR_PATH . 'includes/admin/Deal.php';
   require_once TLGB_DIR_PATH. 'includes/class-tlgb-main.php';
   new TLGBTimeline();
 

@@ -187,7 +187,8 @@ if (!class_exists('TLGBAdminMenu')) {
         wp_enqueue_style('tlgb-shortcode-column', TLGB_DIR_URL. 'build/column.css', [], TLGB_VERSION);
         wp_enqueue_script('tlgb-shortcode-column', TLGB_DIR_URL. 'build/column.js', ['wp-i18n'], TLGB_VERSION, true);
       }
-      if ('timeline_block_page_tlgb-dashboard' === $hook) {
+      // The Black Friday page (TimelineBlock\Admin\Deal) is mounted by the same dashboard script
+      if ('timeline_block_page_tlgb-dashboard' === $hook || false !== strpos( (string) $hook, \TimelineBlock\Admin\Deal::SLUG )) {
         wp_enqueue_style('tlgb-admin-dashboard', TLGB_DIR_URL . 'build/admin-dashboard.css', [], TLGB_VERSION);
         $asset_path = TLGB_DIR_PATH . 'build/admin-dashboard.asset.php';
         $asset_file = file_exists( $asset_path ) ? include $asset_path : [];
